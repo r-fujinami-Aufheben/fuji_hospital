@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://r-fujinami-aufheben.github.io/fuji_hospital/sitemap.xml
